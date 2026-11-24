@@ -6,3 +6,4 @@ Welcome to the whiskerworks-shop wiki!
 - [[Sprint 130 notes|Sprint-130-Notes]]
 - [[Sprint 131 notes|Sprint-131-Notes]]
 - [[Sprint 132 notes|Sprint-132-Notes]]
+- [[Sprint 133 notes|Sprint-133-Notes]]

@@ -7,3 +7,4 @@
 - [[Catalog Service|Catalog-Service]]
 - [[Checkout Service|Checkout-Service]]
 - [[Recommendations Service|Recommendations-Service]]
+- [[Search Service|Search-Service]]
