@@ -6,4 +6,4 @@
 
 ## Decisions
 - Retry policy: 3 attempts
-- Owner: Design
+- Owner: Security
