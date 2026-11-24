@@ -9,3 +9,4 @@
 - [[Payments Service|Payments-Service]]
 - [[Recommendations Service|Recommendations-Service]]
 - [[Search Service|Search-Service]]
+- [[Shipping Service|Shipping-Service]]
