@@ -8,6 +8,7 @@
 - [[Checkout Service|Checkout-Service]]
 - [[Inventory Service|Inventory-Service]]
 - [[Loyalty Service|Loyalty-Service]]
+- [[Notifications Service|Notifications-Service]]
 - [[Payments Service|Payments-Service]]
 - [[Recommendations Service|Recommendations-Service]]
 - [[Reviews Service|Reviews-Service]]
