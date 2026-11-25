@@ -8,5 +8,6 @@
 - [[Checkout Service|Checkout-Service]]
 - [[Payments Service|Payments-Service]]
 - [[Recommendations Service|Recommendations-Service]]
+- [[Reviews Service|Reviews-Service]]
 - [[Search Service|Search-Service]]
 - [[Shipping Service|Shipping-Service]]
