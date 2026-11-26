@@ -15,3 +15,4 @@ Welcome to the whiskerworks-shop wiki!
 - [[Sprint 139 notes|Sprint-139-Notes]]
 - [[Sprint 140 notes|Sprint-140-Notes]]
 - [[Sprint 141 notes|Sprint-141-Notes]]
+- [[Sprint 142 notes|Sprint-142-Notes]]
