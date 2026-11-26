@@ -2,3 +2,6 @@
 
 ## Update 2026-11-20 17:03
 Design review scheduled for Thursday, mockups attached below.
+
+## Update 2026-11-26 09:05
+Metrics after the fix: p95 latency down from 840 ms to 310 ms.
