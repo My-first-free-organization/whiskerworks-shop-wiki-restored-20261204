@@ -2,3 +2,6 @@
 
 ## Update 2026-11-23 13:03
 Confirmed fixed in production after the 14:00 deploy.
+
+## Update 2026-11-27 09:05
+QA verified on Chrome, Firefox and Safari. Moving to Done.
