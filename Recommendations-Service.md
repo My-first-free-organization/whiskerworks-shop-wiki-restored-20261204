@@ -5,3 +5,6 @@ Could we split this into two tickets? The API part and the UI part are independe
 
 ## Update 2026-11-26 13:05
 Customer escalation from the support queue, bumping priority.
+
+## Update 2026-12-01 17:05
+Design review scheduled for Thursday, mockups attached below.
