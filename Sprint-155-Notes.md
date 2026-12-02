@@ -6,4 +6,4 @@
 
 ## Decisions
 - Retry policy: 5 attempts
-- Owner: SRE
+- Owner: API Team

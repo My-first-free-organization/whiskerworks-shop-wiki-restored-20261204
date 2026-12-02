@@ -8,3 +8,6 @@ Customer escalation from the support queue, bumping priority.
 
 ## Update 2026-12-01 17:05
 Design review scheduled for Thursday, mockups attached below.
+
+## Update 2026-12-02 06:53
+Reproduced on staging with the latest build. Looking into it now.
