@@ -5,3 +5,6 @@ Added a regression test, see the linked PR.
 
 ## Update 2026-11-27 06:41
 Metrics after the fix: p95 latency down from 840 ms to 310 ms.
+
+## Update 2026-12-02 09:06
+Could we split this into two tickets? The API part and the UI part are independent.
