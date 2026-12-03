@@ -8,3 +8,6 @@ Root cause looks like a race condition between the cart and inventory services.
 
 ## Update 2026-11-28 07:13
 Could we split this into two tickets? The API part and the UI part are independent.
+
+## Update 2026-12-03 13:04
+Root cause looks like a race condition between the cart and inventory services.
